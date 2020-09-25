@@ -12,6 +12,6 @@
 
 > 基于 G2Plot 的[开放开发能力]()，定制的第三方图表，弥补 G2Plot 官方通用图表数量的限制。
 
-| 项目名 | 演示地址 | 描述 | 版本 |
+| 项目名 | 演示 | 描述 | 版本 |
 |---|---|---|---|
-| [G2Plot-QRCode](https://github.com/hustcc/G2Plot-QRCode) | [前往](https://git.hust.cc/G2Plot-QRCode) | Draw a QRCode with G2Plot.. | [![npm](https://img.shields.io/npm/v/g2plot-qrcode.svg)](https://www.npmjs.com/package/g2plot-qrcode) |
+| [G2Plot-QRCode](https://github.com/hustcc/G2Plot-QRCode) | [前往](https://git.hust.cc/G2Plot-QRCode) | Draw a QRCode with G2Plot. | [![npm](https://img.shields.io/npm/v/g2plot-qrcode.svg)](https://www.npmjs.com/package/g2plot-qrcode) |
